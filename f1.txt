@@ -1,1 +1,1 @@
-file1
+file1Updated content in branch2
